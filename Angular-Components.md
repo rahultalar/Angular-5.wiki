@@ -13,15 +13,15 @@ Why Use Components
 * Better Teamwork 
 
 
-`import { Component } from '@angular/core';`
+`import { Component } from '@angular/core';`<br>
 
-`@Component({`
-  `selector: 'app-root',`
-  `templateUrl: './app.component.html',`
-  `styleUrls: [ './app.component.css' ]`
-`})`
-`export class AppComponent  {`
-  `name = 'Angular 5 a';`
-`}`
+`@Component({`<br>
+  `selector: 'app-root',`<br>
+  `templateUrl: './app.component.html',`<br>
+  `styleUrls: [ './app.component.css' ]`<br>
+`})`<br>
+`export class AppComponent  {`<br>
+  `name = 'Angular 5 a';`<br>
+`}`<br>
 
 

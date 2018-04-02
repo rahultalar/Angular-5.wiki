@@ -30,3 +30,16 @@ Why Use Components
 `}`<br>
 
 
+Angular creates, updates and destroys components as the user moves through the application. This is called as life cycle.
+Your app can take action at each moment in this lifecycle through the optional lifecycle hooks , like ngOnInit() will let us add some functionlity which components loads 
+
+when we create component  with angular cli command 
+ng  g component components/my-component
+// here component is fodder name 
+// component name is my-component 
+
+creates components/my-component.component.ts
+creates components/my-component.component.html
+creates components/my-component.component.css
+adds to @ngModule 
+

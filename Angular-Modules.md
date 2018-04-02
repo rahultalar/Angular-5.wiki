@@ -1,0 +1,1 @@
+Every Angular Application has and AppModule
